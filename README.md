@@ -44,38 +44,17 @@ Usabilidad: interfaz clara y fácil de usar.
 Rendimiento: tiempos de respuesta menores a 2 segundos por operación principal.
 
 ## 6. Herramientas Necesarias
-### Herramienta
-GitHub
-### Uso
-Control de versiones y colaboración
-### Fase
-Todo el proyecto
+### IDE y lenguaje:
+Visual Studio Code / Python o JavaScript, según el tipo de proyecto.
+### Documentación:
+Markdown en README.md, wikis en GitHub.
+### Pruebas: 
+Unitarias integradas en el repositorio o GitHub Actions para automatización.
+##3 Control de versiones:
+Git para manejo de ramas, commits, pull requests.
+### Análisis de métricas:
+Herramientas de GitHub (Insights) y anotaciones manuales para feedback.
 
-### Herramienta
-Visual Studio Code
-### Uso
-IDE para desarrollo
-### Fase
-Codificación
-
-### Herramienta
-HTML, CSS, JavaScript y Python (o Node.js)
-### Uso
-Lenguajes de programación
-### Fase
-Desarrollo
-
-### Herramienta
-SQLite o MySQL
-### Uso
-Base de datos
-### Fase
-Desarrollo y pruebas
-
-### Herramienta
-Postman
-### Uso
-Pruebas de API
-### Fase
-Testeo
+## Resumen de ejecución
+Se iniciaría con la preparación de la estructura del repositorio y el plan del proyecto, continuando con la codificación y documentación combinando análisis cuantitativo (métricas de commits y revisiones) y cualitativo (comentarios y claridad de documentación). Las reuniones periódicas coordinarían la colaboración, resolución de dudas y ajuste de flujos de trabajo. Finalmente, se consolidaría el repositorio aplicando mejoras basadas en los datos recogidos y en la retroalimentación cualitativa para asegurar que el proyecto sea funcional, claro y sostenible para futuros colaboradores.
 
